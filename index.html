@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D’ARTZ | Art - Music - Philosophy</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #07060C;
+      color: #fff;
+      line-height: 1.6;
+    }
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+      background: radial-gradient(circle at center, #1a1a2e 0%, #07060C 70%);
+    }
+    .birpac-top {
+      font-size: 4.5rem;
+      font-weight: 900;
+      letter-spacing: 0.3em;
+      color: #FFD166;
+      text-shadow: 0 0 20px #FFD166, 0 0 40px #FFD166;
+      margin-bottom: 1rem;
+    }
+    h1 {
+      font-size: 3.5rem;
+      background: linear-gradient(90deg, #00E5FF, #FF2D95);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.5rem;
+    }
+    .subtitle {
+      font-size: 1.8rem;
+      color: #FFD166;
+      margin-bottom: 2rem;
+    }
+    .values {
+      font-size: 1.6rem;
+      letter-spacing: 0.15em;
+      margin: 2rem 0;
+      color: #00E5FF;
+    }
+    .card-container {
+      margin: 3rem 0;
+      max-width: 500px;
+      width: 100%;
+    }
+    .trading-card {
+      background: #000;
+      border: 12px solid #FFD166;
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: 0 0 30px #FFD166, 0 0 60px rgba(255, 209, 102, 0.5);
+      position: relative;
+    }
+    .trading-card::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 22px;
+      background: linear-gradient(45deg, #00E5FF, #FF2D95, #00E5FF);
+      z-index: -1;
+      filter: blur(8px);
+    }
+    .card-title {
+      font-size: 1.4rem;
+      color: #00E5FF;
+      margin-bottom: 1.5rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+    .definition {
+      margin: 1.2rem 0;
+      padding: 0.8rem;
+      background: rgba(0, 229, 255, 0.08);
+      border-left: 4px solid #00E5FF;
+      border-radius: 4px;
+    }
+    .def-label {
+      color: #FF2D95;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+    .def-text {
+      color: #00E5FF;
+      font-size: 1rem;
+      margin-top: 0.3rem;
+    }
+    .bottom-bar {
+      margin-top: 3rem;
+      text-align: center;
+    }
+    .birpac-gold {
+      font-size: 2rem;
+      color: #FFD166;
+      font-weight: bold;
+      letter-spacing: 0.2em;
+      text-shadow: 0 0 15px #FFD166;
+    }
+    .legacy {
+      font-size: 1.4rem;
+      color: #00E5FF;
+      margin-top: 0.5rem;
+      letter-spacing: 0.1em;
+    }
+    .cta {
+      margin-top: 3rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 1rem 2.5rem;
+      background: linear-gradient(90deg, #FF2D95, #00E5FF);
+      color: #000;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 50px;
+      font-size: 1.2rem;
+      box-shadow: 0 0 20px rgba(255, 45, 149, 0.5);
+      transition: transform 0.2s;
+    }
+    .btn:hover { transform: scale(1.05); }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #666;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="birpac-top">BIRPAC</div>
+    <h1>D’ARTZ</h1>
+    <p class="subtitle">Art • Music • Philosophy</p>
+    <div class="values">Live • Learn • Love • Laugh • Legacy</div>
+
+    <div class="card-container">
+      <div class="trading-card">
+        <div class="card-title">Core Definitions</div>
+        <div class="definition">
+          <div class="def-label">Philosophy</div>
+          <div class="def-text">Understanding the nature of reality</div>
+        </div>
+        <div class="definition">
+          <div class="def-label">Psychology</div>
+          <div class="def-text">The scientific study of brain, mind, behaviour</div>
+        </div>
+        <div class="definition">
+          <div class="def-label">Knowledge</div>
+          <div class="def-text">Information, understanding from experience or education</div>
+        </div>
+        <div class="definition">
+          <div class="def-label">Wisdom</div>
+          <div class="def-text">Use knowledge, experience, understanding, sensible decisions</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom-bar">
+      <div class="birpac-gold">BIRPAC GOLD</div>
+      <div class="legacy">Live • Learn • Love • Laugh • Legacy</div>
+    </div>
+
+    <div class="cta">
+      <a href="#" class="btn">Enter the Legacy</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>D’ARTZ • Art - Music - Philosophy • Seed 424242</p>
+  </footer>
+</body>
+</html>
