@@ -50,48 +50,51 @@
     }
     .card-container {
       margin: 3rem 0;
-      max-width: 500px;
+      max-width: 520px;
       width: 100%;
     }
     .trading-card {
       background: #000;
-      border: 12px solid #FFD166;
-      border-radius: 20px;
-      padding: 2rem;
-      box-shadow: 0 0 30px #FFD166, 0 0 60px rgba(255, 209, 102, 0.5);
+      border: 14px solid #FFD166;
+      border-radius: 24px;
+      padding: 2.2rem;
+      box-shadow: 0 0 40px #FFD166, 0 0 80px rgba(0, 229, 255, 0.4), inset 0 0 30px rgba(0, 229, 255, 0.1);
       position: relative;
     }
     .trading-card::before {
       content: '';
       position: absolute;
-      inset: -4px;
-      border-radius: 22px;
-      background: linear-gradient(45deg, #00E5FF, #FF2D95, #00E5FF);
+      inset: -6px;
+      border-radius: 28px;
+      background: linear-gradient(45deg, #00E5FF, #FF2D95, #00E5FF, #FFD166);
       z-index: -1;
-      filter: blur(8px);
+      filter: blur(12px);
+      opacity: 0.8;
     }
     .card-title {
-      font-size: 1.4rem;
+      font-size: 1.5rem;
       color: #00E5FF;
       margin-bottom: 1.5rem;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.15em;
+      text-shadow: 0 0 10px #00E5FF;
     }
     .definition {
-      margin: 1.2rem 0;
-      padding: 0.8rem;
-      background: rgba(0, 229, 255, 0.08);
-      border-left: 4px solid #00E5FF;
-      border-radius: 4px;
+      margin: 1.3rem 0;
+      padding: 0.9rem 1rem;
+      background: rgba(0, 229, 255, 0.1);
+      border-left: 5px solid #00E5FF;
+      border-radius: 6px;
     }
     .def-label {
       color: #FF2D95;
       font-weight: bold;
-      font-size: 1.1rem;
+      font-size: 1.15rem;
+      text-shadow: 0 0 8px #FF2D95;
     }
     .def-text {
       color: #00E5FF;
-      font-size: 1rem;
+      font-size: 1.05rem;
       margin-top: 0.3rem;
     }
     .bottom-bar {
@@ -99,17 +102,17 @@
       text-align: center;
     }
     .birpac-gold {
-      font-size: 2rem;
+      font-size: 2.1rem;
       color: #FFD166;
       font-weight: bold;
-      letter-spacing: 0.2em;
-      text-shadow: 0 0 15px #FFD166;
+      letter-spacing: 0.25em;
+      text-shadow: 0 0 15px #FFD166, 0 0 30px #FFD166;
     }
     .legacy {
-      font-size: 1.4rem;
+      font-size: 1.45rem;
       color: #00E5FF;
       margin-top: 0.5rem;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.12em;
     }
     .cta {
       margin-top: 3rem;
